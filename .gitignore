@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+downloads/
+download/
+*.db
+*.sqlite*
+cookies*.txt
+.env
